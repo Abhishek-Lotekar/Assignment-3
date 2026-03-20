@@ -1,0 +1,538 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container-first{
+    /* border: 2px solid red; */
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.container-first-mini{
+    /* border: 2px solid green; */
+    height: 100%;
+    width: 65%;
+}
+.container-first-mini-inner{
+    /* border: 2px solid black; */
+    height: 80%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 7%;
+}
+.inner-navbar{
+    /* border: 2px solid black; */
+    height: 7%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 6%;
+    display: flex;
+    justify-content: space-between;
+}
+.navbar-head-first{
+    /* border: 2px solid red; */
+    height: 100%;
+    width: 25%;
+    color: #1E0E62;
+}
+.navbar-head-second{
+    /* border: 2px solid red; */
+    height: 100%;
+    width: 35%;
+    display: flex;
+}
+.right-head-first{
+    /* border: 2px solid black; */
+    height: 100%;
+    width: 50%;
+    color: #15143966;
+}
+.right-head-second{
+    /* border: 2px solid black; */
+    height: 100%;
+    width: 50%;
+    text-align: center;
+      color: #15143966;
+}
+.inner-big-head{
+    /* border: 2px solid black; */
+    height: 40%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 8%;
+}
+.big-heading{
+    /* border: 2px solid blue; */
+    height: 60%;
+    width: 100%;
+    font-size: 195%;
+    color: #1E0E62;
+}
+.big-paragraph{
+    /* border: 2px solid blue; */
+    height: 25%;
+    width: 80%;
+    margin-top: 5%;
+    color: #15143966;
+}
+.inner-button{
+    /* border: 2px solid black; */
+    height: 20%;
+    width:  50%;
+    margin-left: 10%;
+    margin-top: 5%;
+}
+.button-div{
+    /* border: 2px solid green; */
+    height: 50%;
+    width: 100%;
+    display: flex;
+    gap: 5%;
+}
+.button-first{
+    /* border: 2px solid black; */
+    height: 100%;
+    width: 50%;   
+}
+.button-second{
+    /* border: 2px solid black; */
+    height: 100%;
+    width: 50%;
+}
+.container-second-mini{
+    /* border: 2px solid green; */
+    height: 100%;
+    width: 35%;
+}
+.small-para{
+     /* border: 2px solid green; */
+    height: 30%;
+    width: 100%;
+    margin-top: 4%;
+    color: #15143966;
+}
+.container-second{
+    border: 1px solid rgb(156, 56, 127);
+    height: 100%;
+    width: 100%;
+    background-image: url(backgroungimg2.jpg);
+    object-fit: cover;
+    background-repeat: no-repeat;  
+}
+.container-second-first{
+    /* border: 2px solid red; */
+    height: 20%;
+    width: 40%;
+    margin-top: 3%;
+    margin-left: 30%;
+    text-align: center;
+    box-sizing: border-box;   
+}
+.heading-one{
+    /* border: 2px solid black; */
+    height: 50%;
+    width: 100%;
+    color: #FFFFFF;
+}
+.paragraph-one{
+    /* border: 2px solid black; */
+    height: 40%;
+    width: 75%;
+    margin-left: 12%;
+   color:#fafaffbc;
+}
+.container-second-second{
+    /* border: 2px solid red; */
+    height: 60%;
+    width: 60%;
+    margin-top: 3%;
+    margin-left: 20%;
+    display: flex;
+    gap: 6vh;  
+}
+.box-one{
+    border: 2px solid #9b9898d2;
+    height: 100%;
+    width: 30%;
+    border-radius:2%;
+}
+.easy-to-use{
+    /* border: 2px solid black; */
+    height: 80%;
+    width: 80%;
+    margin-top: 13%;
+    margin-left: 10%;
+}
+.logo-first{
+    /* border: 2px solid blue; */
+    height: 15%;
+    width: 100%;
+    margin-top: 15%;
+    text-align: center;
+}
+.head-first{
+    /* border: 2px solid blue; */
+    height: 10%;
+    width: 100%;
+    margin-top: 5%;
+    text-align: center;
+    color: #FFFFFF;
+}
+.para-first{
+    /* border: 2px solid blue; */
+    height: 30%;
+    width: 100%;
+    margin-top: 5%;
+    text-align: center;
+    color:#fafaffbc;
+}
+.box-one-button{
+    /* border: 2px solid blue; */
+    height: 20%;
+    width: 100%;
+    margin-top: 9%;
+    text-align: center;  
+}
+.box-two{
+  border: 2px solid #9b9898d2;
+    height: 100%;
+    width: 30%;
+    border-radius:2%;
+}
+.Variety-of-Designs{
+    /* border: 2px solid black; */
+    height: 80%;
+    width: 80%;
+    margin-top: 13%;
+    margin-left: 10%;
+}
+.logo-second{
+     /* border: 2px solid blue; */
+    height: 15%;
+    width: 100%;
+    margin-top: 15%;
+    text-align: center;
+}
+.head-second{
+    /* border: 2px solid blue; */
+    height: 10%;
+    width: 100%;
+    margin-top: 5%;
+    text-align: center;
+    color: #FFFFFF;
+}
+.para-second{
+     /* border: 2px solid blue; */
+    height: 30%;
+    width: 100%;
+    margin-top: 5%;
+    text-align: center;
+    color:#fafaffbc;
+}
+.box-two-button{
+     /* border: 2px solid blue; */
+    height: 20%;
+    width: 100%;
+    margin-top: 9%;
+    text-align: center;
+}
+.box-three{
+   border: 2px solid #9b9898d2;
+    height: 100%;
+    width: 30%;
+    border-radius:2%;
+}
+.Feel-Our-Design{
+    /* border: 2px solid black; */
+    height: 80%;
+    width: 80%;
+    margin-top: 13%;
+    margin-left: 10%;
+}
+.logo-third{
+     /* border: 2px solid blue; */
+    height: 15%;
+    width: 100%;
+    margin-top: 15%;
+    text-align: center;   
+}
+.head-third{
+    /* border: 2px solid blue; */
+    height: 10%;
+    width: 100%;
+    margin-top: 5%;
+    text-align: center;
+    color: #FFFFFF;
+}
+.para-third{
+      /* border: 2px solid blue; */
+    height: 30%;
+    width: 100%;
+    margin-top: 5%;
+    text-align: center;
+   color:#fafaffbc;
+}
+.box-three-button{
+     /* border: 2px solid blue; */
+    height: 20%;
+    width: 100%;
+    margin-top: 9%;
+    text-align: center;
+}
+.container-third{
+    /* border: 2px solid red; */
+    height: 100%;
+    width: 100%;;
+}
+.third-box-first{
+    /* border: 2px solid rgb(124, 230, 124); */
+    height: 30%;
+    width: 60%;
+    margin-top: 4%;
+    margin-left: 20%;
+}
+.small-div-first{
+    /* border: 2px solid black; */
+    height: 20%;
+    width: 100%;
+    text-align: center;
+    color: #1E0E62;
+}
+.small-div-second{
+    /* border: 2px solid black; */
+    height: 30%;
+    width: 55%;
+    margin-top: 2%;
+    margin-left: 23%;
+     text-align: center;
+     color: #15143966;
+}
+.small-div-third{
+    /* border: 2px solid black; */
+    height: 30%;
+    width: 100%;
+    margin-top: 2%;
+    text-align: center;
+}
+.third-box-second{
+   /* border: 2px solid rgb(124, 230, 124); */
+    height: 45%;
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 3%;
+    display: flex;
+    gap: 3%; 
+}
+.clint-first{
+    border: 2px solid #EBEAED;
+    height: 100%;
+    width: 31%;
+    border-radius: 3%;   
+}
+.clint-first-photo{
+    /* border: 2px solid black; */
+    height: 20%;
+    width: 20%;
+    margin-top: 8%;
+    margin-left: 40%;
+}
+.clint-first-name{
+    /* border: 2px solid black; */
+    height: 30%;
+    width: 100%;
+    margin-top: 5%;
+}
+.name{
+    /* border: 2px solid rgb(125, 124, 124); */
+    height: 40%;
+    width: 100%;
+    margin-top: 2%;
+    text-align: center;
+    color: #1E0E62;
+}
+.role{
+     /* border: 2px solid gray; */
+    height: 30%;
+    width: 100%;
+    margin-top: 1%;
+    text-align: center;
+    color: #15143966;
+}
+.clint-first-logos{
+    /* border: 2px solid rgb(3, 3, 3); */
+    height: 20%;
+    width: 100%;
+    margin-top: 12%;
+    display: flex;
+}
+#logo-twitter{
+    border: 2px solid #EBEAED;
+   
+    height: 100%;
+    width: 33%;
+}
+#twitter{
+     /* border: 2px solid #EBEAED; */
+    height: 30%;
+    width: 22%;
+    margin-top: 17%;
+    margin-left: 36%;
+}
+#facebook{
+    /* border: 2px solid #EBEAED; */
+    height: 30%;
+    width: 22%;
+    margin-top: 17%;
+    margin-left: 37%;
+}
+#star{
+    /* border: 2px solid #EBEAED; */
+    height: 30%;
+    width: 22%;
+    margin-top: 17%;
+    margin-left: 37%;
+}
+#logo-facebook{
+    border: 2px solid #EBEAED;
+    height: 100%;
+    width: 33%;
+}
+#logo-star{
+   border: 2px solid #EBEAED;
+    height: 100%;
+    width: 33%;
+}
+.clint-second{
+     border: 2px solid #EBEAED;
+     border-radius: 3%;
+    height: 100%;
+    width: 31%;
+}
+.clint-second-photo{
+    /* border: 2px solid black; */
+    height: 20%;
+    width: 20%;
+    margin-top: 8%;
+    margin-left: 40%;
+}
+.clint-second-name{
+    /* border: 2px solid black; */
+    height: 30%;
+    width: 100%;
+    margin-top: 5%;
+     color: #1E0E62;
+}
+.name-two{
+     /* border: 2px solid rgb(125, 124, 124); */
+    height: 40%;
+    width: 100%;
+    margin-top: 2%;
+    text-align: center;
+}
+.role-two{
+    /* border: 2px solid gray; */
+    height: 30%;
+    width: 100%;
+    margin-top: 1%;
+    text-align: center;
+    color: #15143966;
+}
+.clint-second-logos{
+    /* border: 2px solid black; */
+    height: 20%;
+    width: 100%;
+    margin-top: 12%;
+    display: flex;
+}
+.clint-third{
+     border: 2px solid #EBEAED;
+     border-radius: 3%;
+    height: 100%;
+    width: 31%;
+}
+.clint-third-photo{
+    /* border: 2px solid black; */
+    height: 20%;
+    width: 20%;
+    margin-top: 8%;
+    margin-left: 40%;
+}
+.clint-third-name{
+    /* border: 2px solid black; */
+    height: 30%;
+    width: 100%;
+    margin-top: 5%;
+    color: #1E0E62;
+}
+.name-three{
+    /* border: 2px solid rgb(125, 124, 124); */
+    height: 40%;
+    width: 100%;
+    margin-top: 2%;
+    text-align: center;
+}
+.role-three{
+    /* border: 2px solid gray; */
+    height: 30%;
+    width: 100%;
+    margin-top: 1%;
+    text-align: center;
+    color: #15143966;
+}
+.clint-third-logos{
+    /* border: 2px solid black; */
+    height: 20%;
+    width: 100%;
+    margin-top: 12%;
+    display: flex;
+}
+.container-fourth{
+    border: 2px solid  #1E0E62;
+    height: 40%;
+    width: 100%;
+    background-color: #1E0E62;
+}
+.info-first{
+    /* border: 2px solid black; */
+    width: 60%;
+    height:15%;
+    margin-top: 5%;
+    margin-left: 20%;
+    display: flex;
+    text-align: center;
+    color: #FFFFFF;
+}
+.div-first{
+    /* border: 2px solid palevioletred; */
+    height: 100%;
+    width: 20%;
+}
+.div-second{
+    /* border: 2px solid palevioletred; */
+    height: 100%;
+    width: 20%;
+}
+.div-third{
+    /* border: 2px solid palevioletred; */
+    height: 100%;
+    width: 20%;
+}
+.div-fourth{
+    /* border: 2px solid palevioletred; */
+    height: 100%;
+    width: 20%;
+}
+.div-fifth{
+    /* border: 2px solid palevioletred; */
+    height: 100%;
+    width: 20%;
+}
+.info-second{
+    /* border: 2px solid black; */
+    width: 60%;
+    height: 15%;
+    margin-top: 4%;
+    margin-left: 20%;
+    text-align: center;
+    color: #FFFFFF;
+}
